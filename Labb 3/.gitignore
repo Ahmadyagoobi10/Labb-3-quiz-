@@ -1,0 +1,17 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.vscode/
+
+# Build folders
+bin/
+obj/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.cache
+
+# Others
+*.DS_Store
