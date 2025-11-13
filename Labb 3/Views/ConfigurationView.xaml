@@ -5,7 +5,7 @@
              MinHeight="420" MinWidth="720">
     <UserControl.Resources>
        
-        <SolidColorBrush x:="AccentBrush" Color="OliveDrab"/>
+        <SolidColorBrush x:Key="AccentBrush" Color="OliveDrab"/>
         <Style TargetType="Button">
             <Setter Property="Padding" Value="8,6"/>
             <Setter Property="Margin" Value="4"/>
